@@ -1,1 +1,1 @@
-Welcome to the format-ips wiki!
+No wikis!
